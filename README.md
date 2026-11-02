@@ -183,7 +183,7 @@ What is **not** tested: real calls to Meta (no credentials in CI). The request s
 ---
 
 Need this wired into your business? SkynetLabs builds voice agents, n8n back offices and sites that convert → https://skynetjoe.com
-Contact: info@skynetjoe.com
+Contact: waseem@skynetjoe.com
 
 ## License
 
